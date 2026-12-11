@@ -1,0 +1,619 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: bisque;
+}
+
+.fon_style {
+    background-color: gray;
+}
+
+h1 {
+    margin: 0;
+}
+
+.head_container {
+    display: flex;
+    justify-content: space-between;
+    border: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    height: 100px;
+    background-color: rgb(1, 73, 1);
+}
+
+.head_container h2 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.head_container h2 a:hover {
+    opacity: 0.8;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: stretch;
+    width: 80%;
+}
+
+.logo {
+    display: flex;
+    padding-left: 20px;
+    justify-content: left;
+    align-items: center;
+    text-align: left;
+    width: 25%;
+    height: 100px;
+    font-size: 24pt;
+    color: rgb(255, 36, 0);
+}
+
+.nav-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 33%;
+    text-align: center;
+    color: rgb(253, 245, 230);
+    font-size: 24pt;
+    text-decoration: none;
+}
+
+.nav-button:hover {
+    background: rgb(1, 100, 1);
+    ;
+}
+
+
+
+.logo_1 {
+    color: red;
+    text-align: center;
+    height: 50%;
+    font-size: 15px;
+}
+
+.logo_2 {
+    color: red;
+    text-align: center;
+    height: 50%;
+    font-size: 15px;
+}
+
+.body_container_home {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+}
+
+.text_home {
+    background-color: bisque;
+    color: rgb(0, 0, 0);
+    font-size: 22px;
+    padding: 20px;
+    width: 40%;
+}
+
+.photo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_home {
+    background-color: bisque;
+    width: 60%;
+    padding: 20px;
+}
+
+.photo_home img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.burger {
+    display: none;
+    width: 30px;
+    height: 22px;
+    flex-direction: column;
+    justify-content: space-between;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.burger span {
+    display: block;
+    width: 100%;
+    height: 5px;
+    background-color: white;
+    border-radius: 2px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    gap: 20px;
+    padding: 20px;
+    max-width: 800px;
+}
+
+.text-format {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #222;
+    width: 100%;
+    height: 100%;
+}
+
+.footer_array {
+    font-size: 22px;
+    padding: 30px;
+    color: bisque;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 16px;
+    font-style: italic;
+    color: #444;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.start_history {
+    background-color: bisque;
+}
+
+.text_1 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.photo_1 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text_2 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_3 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_4 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_5 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_6 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_7 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.text_8 {
+    padding: 3% 20%;
+    font-size: 22px;
+    text-align: center;
+}
+
+.photo_2 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_3 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_4 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_5 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_6 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_7 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_8 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_9 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo_10 {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.vid {
+    margin: 30px auto;
+    width: 100%;
+    max-width: 800px;
+}
+
+.vid video {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.photo_1 figure {
+    width: 30%;
+}
+
+.photo_1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.history_table {
+    margin: 40px auto;
+    max-width: 800px;
+    padding: 0 15px;
+}
+
+.history_table h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.history_table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history_table th,
+.history_table td {
+    border: 1px solid #444;
+    padding: 10px 14px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.history_table th {
+    background-color: #444;
+    color: #fff;
+}
+
+
+.history_table tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* первая колонка не растягивается */
+.history_table td:first-child {
+    width: 180px;
+    white-space: nowrap;
+}
+
+
+.photo_2 figure,
+.photo_3 figure,
+.photo_4 figure,
+.photo_5 figure,
+.photo_6 figure,
+.photo_7 figure,
+.photo_8 figure,
+.photo_9 figure,
+.photo_10 figure {
+    width: 30%;
+}
+
+.photo_2 img,
+.photo_3 img,
+.photo_4 img,
+.photo_5 img,
+.photo_6 img,
+.photo_7 img,
+.photo_8 img,
+.photo_9 img,
+.photo_10 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-size: 16px;
+    font-style: italic;
+    color: #444;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.BURGER {
+    display: none;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #d9bf9b;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input:not([type]) {
+    width: 400px;
+    padding: 10px 14px;
+    font-size: 14px;
+    color: #333;
+    background-color: #f9f9f9;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    outline: none;
+    box-sizing: border-box;
+    margin-bottom: 16px;
+}
+
+#info {
+    min-height: 100px;
+    resize: vertical;
+    padding: 12px 14px;
+}
+
+.form-container input:focus {
+    background-color: #fff;
+}
+
+.form-container #submit-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background-color: rgb(1, 73, 1);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.form-container #submit-button:hover {
+    background-color: #3a7bc8;
+}
+
+.form-container #submit-button:active {
+    transform: scale(0.98);
+}
+
+.form-container br {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .history_table th,
+    .history_table td {
+        padding: 8px 8px;
+        font-size: 14px;
+    }
+
+    .history_table td:first-child {
+        width: auto;
+        white-space: normal;
+    }
+
+
+    .text_home,
+    .photo_home {
+        width: 100%;
+    }
+
+    .photo_1 figure {
+        width: 80%;
+    }
+
+    .photo_2 figure,
+    .photo_3 figure,
+    .photo_4 figure,
+    .photo_5 figure,
+    .photo_6 figure,
+    .photo_7 figure,
+    .photo_8 figure,
+    .photo_9 figure,
+    .photo_10 figure {
+        width: 100%;
+    }
+
+    .BURGER {
+        display: block;
+        position: relative;
+    }
+
+    .nav-container {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+    }
+
+    .burger span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background: #000000;
+        border-radius: 1px;
+        transition: transform 0.3s, opacity 0.3s;
+    }
+
+    .burger_menu {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background: #222;
+        border-radius: 8px;
+        padding: 15px;
+        min-width: 220px;
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+    }
+
+    .burger_menu.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .burger_menu ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .burger_menu li+li {
+        margin-top: 10px;
+    }
+
+    .burger_menu a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+        display: block;
+        padding: 5px;
+    }
+
+    .form-container {
+        max-width: 100%;
+        margin: 12px auto;
+        padding: 20px 16px;
+    }
+
+    .form-container input[type="text"],
+    .form-container input[type="email"],
+    .form-container input:not([type]),
+    .form-container textarea {
+        width: 100%;
+        font-size: 16px;
+        padding: 12px 14px;
+    }
+
+    #info {
+        min-height: 120px;
+    }
+
+    .form-container #submit-button {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    .form-container #submit-button:hover {
+        background-color: rgb(1, 73, 1);
+    }
+}
